@@ -1,12 +1,12 @@
 {
-    "version": "447",
+    "version": "448",
     "description": "Feature packed cross-platform music tracker for Last.fm, ListenBrainz, Libre.fm, Pleroma and other compatible services",
     "homepage": "https://kawaiidango.github.io/pano-scrobbler/",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kawaiiDango/pano-scrobbler/releases/download/447/pano-scrobbler-windows-x64.exe#/dl.7z",
-            "hash": "d7b2a7d96bb033f1218d06e9c953c146b369f5a593be1928188084a2047360e1"
+            "url": "https://github.com/kawaiiDango/pano-scrobbler/releases/download/448/pano-scrobbler-windows-x64.exe#/dl.7z",
+            "hash": "c3f0d6e5d6c91352cfa67557464b99e76bee94dfff9d10882a715af2276ec993"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$*\", \"$dir\\Uninstall*\" -Recurse",
