@@ -1,12 +1,12 @@
 {
-    "version": "3.13.0",
+    "version": "3.14.0",
     "description": "OCS 浏览器自动化神器，一键浏览器多开，用户脚本环境一键配置。",
     "homepage": "https://docs.ocsjs.com/docs/app",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ocsjs/ocs-desktop/releases/download/v3.13.0/ocs-3.13.0-setup-win-x64.exe#/dl.7z",
-            "hash": "70be666688a29e02b140d189e2fb6fb792104d19371b94979a339112385e57e4",
+            "url": "https://github.com/ocsjs/ocs-desktop/releases/download/v3.14.0/ocs-3.14.0-setup-win-x64.exe#/dl.7z",
+            "hash": "babea99de57cdfac02da3584ac5a7e8fd426458f6922c8ce01f1e2ba3df1cf93",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\" -Recurse"
