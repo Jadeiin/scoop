@@ -1,12 +1,12 @@
 {
-    "version": "2.69.1",
+    "version": "2.73.1",
     "description": "Email-based secure instant messaging",
     "homepage": "https://delta.chat/",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/deltachat/deltachat-desktop/releases/download/v2.69.1/DeltaChat-2.69.1-Portable.x64.exe#/dl.7z",
-            "hash": "ac7914da13db6021d5d83fa79e53e4a2ed60d56ef20f79d80291b2fd6ca1b892",
+            "url": "https://github.com/deltachat/deltachat-desktop/releases/download/v2.73.1/DeltaChat-2.73.1-Portable.x64.exe#/dl.7z",
+            "hash": "cc8e9d7688845eab65d1109b9783794057fe54e6008c7d26efa1fbacfaabac6b",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\" -Recurse"
