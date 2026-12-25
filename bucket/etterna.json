@@ -1,13 +1,13 @@
 {
-    "version": "0.74.4",
+    "version": "0.75.1",
     "description": "Advanced cross-platform rhythm game focused on keyboard play",
     "homepage": "http://etternaonline.com",
     "license": "MIT",
     "notes": "The original skins or themes may be modified when there's an update, please check them out on GitHub",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/etternagame/etterna/releases/download/v0.74.4/Etterna-0.74.4-win64.exe#/dl.7z",
-            "hash": "0f9701553beb6c5c29a54e605d6d6d2c670aebc26dd18ba7446902d27717a2cc"
+            "url": "https://github.com/etternagame/etterna/releases/download/v0.75.1/Etterna-0.75.1-win64.exe#/dl.7z",
+            "hash": "d435b221ae7864d0af516ad39f0c23ee599d17db8b9f2a8b5c12f845ec3661a3"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\Uninstall.exe\" -Recurse",
