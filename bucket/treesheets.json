@@ -1,11 +1,11 @@
 {
-    "version": "3523",
+    "version": "2.27.2",
     "description": "Free Form Data Organizer",
     "homepage": "https://strlen.com/treesheets/",
     "license": "Zlib",
-    "url": "https://github.com/aardappel/treesheets/releases/download/3523/TreeSheets-3523-winx64.zip",
-    "hash": "8e87596d5abab94b17ec612356c2ff8eea7a8eee8b6af06a7c6442beab7de3c2",
-    "extract_dir": "TS",
+    "url": "https://github.com/aardappel/treesheets/releases/download/v2.27.2/TreeSheets-2.27.2-winx64.zip",
+    "hash": "b0adc5e423c160d5d53beade312aa4359e119d14a23de2ffcd47244f12af645b",
+    "extract_dir": "TreeSheets-2.27.2-winx64",
     "pre_install": [
         "ensure \"$persist_dir\" | Out-Null",
         "if (Test-Path \"$persist_dir\\TreeSheets.ini\") {",
