@@ -1,5 +1,5 @@
 {
-    "version": "1.10.0.0",
+    "version": "3.1.0.1219",
     "description": "EXIF metadata viewing tool",
     "homepage": "https://github.com/d2phap/ExifGlass",
     "license": "GPL-3.0-or-later",
@@ -10,9 +10,9 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/d2phap/ExifGlass/releases/download/1.10.0.0/ExifGlass_1.10.0.0_x64.zip",
-            "hash": "ab3f1925640ac5cc150ecf366139565abff06323bfdc53a8e3c34c94adf5fff4",
-            "extract_dir": "ExifGlass_1.10.0.0_net9_x64"
+            "url": "https://github.com/d2phap/ExifGlass/releases/download/3.1.0.1219/ExifGlass_3.1.0.1219_win-x64.zip",
+            "hash": "da9add2f023e3edc36dfd7f9d8e2dec0bcfc3df2b84036676470f5e2230df268",
+            "extract_dir": "ExifGlass_3.1.0.1219_win-x64"
         }
     },
     "bin": "ExifGlass.exe",
