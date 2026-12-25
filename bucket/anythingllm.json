@@ -30,27 +30,15 @@
     ],
     "persist": "User Data",
     "checkver": {
-        "url": "https://github.com/Mintplex-Labs/anything-llm/releases/latest",
-        "script": [
-            "$response = (Invoke-WebRequest -Uri $url -UseBasicParsing -Method Head).BaseResponse",
-            "$release = if ($response.RequestMessage) {",
-            "    $response.RequestMessage.RequestUri.Segments[-1]",
-            "} else {",
-            "    $response.ResponseUri.Segments[-1]",
-            "}",
-            "$version_txt = 'https://github.com/Mintplex-Labs/anything-llm/releases/download/' + $release + '/version.txt'",
-            "$version = (Invoke-RestMethod -Uri $version_txt -UseBasicParsing).Trim()",
-            "Write-Output $version $release"
-        ],
-        "regex": "(\\S+) (?<release>\\S+)"
+        "github": "https://github.com/Mintplex-Labs/anything-llm"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/Mintplex-Labs/anything-llm/releases/download/$matchRelease/AnythingLLMDesktop.exe#/dl.7z"
+                "url": "https://github.com/Mintplex-Labs/anything-llm/releases/download/v$version/AnythingLLMDesktop.exe#/dl.7z"
             },
             "arm64": {
-                "url": "https://github.com/Mintplex-Labs/anything-llm/releases/download/$matchRelease/AnythingLLMDesktop-Arm64.exe#/dl.7z"
+                "url": "https://github.com/Mintplex-Labs/anything-llm/releases/download/v$version/AnythingLLMDesktop-Arm64.exe#/dl.7z"
             }
         }
     }

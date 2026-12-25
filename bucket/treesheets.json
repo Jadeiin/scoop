@@ -24,6 +24,7 @@
         "github": "https://github.com/aardappel/treesheets"
     },
     "autoupdate": {
-        "url": "https://github.com/aardappel/treesheets/releases/download/$version/TreeSheets-$version-winx64.zip"
+        "url": "https://github.com/aardappel/treesheets/releases/download/v$version/TreeSheets-$version-winx64.zip",
+        "extract_dir": "TreeSheets-$version-winx64"
     }
 }

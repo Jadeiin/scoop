@@ -31,7 +31,7 @@
     ],
     "checkver": {
         "github": "https://github.com/Moosync/Moosync",
-        "regex": "/releases/tag/Moosync-v([\\d.]+)"
+        "regex": "Moosync-v([\\d.]+)"
     },
     "autoupdate": {
         "architecture": {

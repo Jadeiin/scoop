@@ -17,8 +17,8 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/ulyssa/iamb/releases/download/v$version/iamb-x86_64-pc-windows-msvc.zip",
-                "extract_dir": "iamb-x86_64-pc-windows-msvc"
+                "url": "https://github.com/ulyssa/iamb/releases/download/v$version/iamb-$version-x86_64-pc-windows-msvc.tar.gz",
+                "extract_dir": "iamb-$version"
             }
         }
     }
