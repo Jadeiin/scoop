@@ -41,7 +41,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gajim.org/downloads/$majorVersion.$minorVersion/Gajim-Portable-$version-64bit.exe#/dl.7z"
+                "url": "https://gajim.org/downloads/$majorVersion.$minorVersion/Gajim-$version-Portable.exe#/dl.7z"
             }
         }
     }

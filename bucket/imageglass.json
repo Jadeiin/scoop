@@ -26,10 +26,7 @@
         "    Add-Content \"$dir\\igconfig.json\" '{\"AutoUpdate\": \"0\"}' -Encoding utf8",
         "}"
     ],
-    "bin": [
-        "ImageGlass.exe",
-        "igcmd.exe"
-    ],
+    "bin": "ImageGlass.exe",
     "shortcuts": [
         [
             "ImageGlass.exe",
@@ -48,8 +45,8 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/d2phap/ImageGlass/releases/download/$version/ImageGlass_$version_x64.zip",
-                "extract_dir": "ImageGlass_x64"
+                "url": "https://github.com/d2phap/ImageGlass/releases/download/$version/ImageGlass_$version_win-x64.zip",
+                "extract_dir": "ImageGlass_$version_win-x64"
             }
         }
     }

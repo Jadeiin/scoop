@@ -1,20 +1,20 @@
 {
-    "version": "0.5.0",
+    "version": "0.6.1",
     "description": "reader is for your command line what the “readability” view is for modern browsers: A lightweight tool offering better readability of web pages on the CLI.",
     "homepage": "https://github.com/mrusme/reader",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mrusme/reader/releases/download/v0.5.0/reader_0.5.0_windows_amd64.tar.gz",
-            "hash": "99e5a462b7d5558923eb5082e5ddecd344fee716069480ff5de49079c1f7da6c"
+            "url": "https://github.com/mrusme/reader/releases/download/v0.6.1/reader_0.6.1_windows_amd64.zip",
+            "hash": "4b4b86ddd6a0b2692b69409d91421557535abc523e48cd84d736aad5e763d4c3"
         },
         "32bit": {
-            "url": "https://github.com/mrusme/reader/releases/download/v0.5.0/reader_0.5.0_windows_386.tar.gz",
-            "hash": "5c898107a1f3633dd8327028bbdd43c4a09f3c9f0f6f505c4c1eb44e43d851cd"
+            "url": "https://github.com/mrusme/reader/releases/download/v0.6.1/reader_0.6.1_windows_386.zip",
+            "hash": "96afafda8cad3f0bb91a45af2a6b91be55c24ef7f854c21537fe22f0d67f8be9"
         },
         "arm64": {
-            "url": "https://github.com/mrusme/reader/releases/download/v0.5.0/reader_0.5.0_windows_arm64.tar.gz",
-            "hash": "f1bffdaa52b1970a47c10706b64be9a6408cdebfa4e338e77012a239c827dd1c"
+            "url": "https://github.com/mrusme/reader/releases/download/v0.6.1/reader_0.6.1_windows_arm64.zip",
+            "hash": "97f3f4b951eac4221e6b61e0527924871a212a67f953825b571f7aabe7ebdc7b"
         }
     },
     "bin": "reader.exe",
@@ -22,17 +22,17 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/mrusme/reader/releases/download/v$version/reader_$version_windows_amd64.tar.gz"
+                "url": "https://github.com/mrusme/reader/releases/download/v$version/reader_$version_windows_amd64.zip"
             },
             "32bit": {
-                "url": "https://github.com/mrusme/reader/releases/download/v$version/reader_$version_windows_386.tar.gz"
+                "url": "https://github.com/mrusme/reader/releases/download/v$version/reader_$version_windows_386.zip"
             },
             "arm64": {
-                "url": "https://github.com/mrusme/reader/releases/download/v$version/reader_$version_windows_arm64.tar.gz"
+                "url": "https://github.com/mrusme/reader/releases/download/v$version/reader_$version_windows_arm64.zip"
             }
         },
         "hash": {
-            "url": "$baseurl/reader_$version_checksums.txt"
+            "url": "$baseurl/checksums.txt"
         }
     }
 }
