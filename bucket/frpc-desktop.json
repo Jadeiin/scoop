@@ -1,12 +1,12 @@
 {
-    "version": "1.2.7",
+    "version": "2.2.0",
     "description": "frp跨平台桌面客户端，可视化配置，轻松实现内网穿透！ 支持所有frp版本",
     "homepage": "https://jwinks.com/p/frp/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/luckjiawei/frpc-desktop/releases/download/v1.2.7/Frpc-Desktop-Setup-1.2.7.exe#/dl.7z",
-            "hash": "sha512:964d8b339ea1fb82b488c3b9c2b1ad4fe2b2b1e6586fd37872845bc035aec305f6eb5b9c34541432d06da97e3306f543cb8ae141ccee5ffbbc5cc9d3e4d31126",
+            "url": "https://github.com/luckjiawei/frpc-desktop/releases/download/v2.2.0/Frpc-Desktop_2.2.0_windows_x64_portable.zip",
+            "hash": "676d9e83de947b12b2471bc309f76ce8a32acd9424914bcc7465f720fdea7e9c",
             "pre_install": [
                 "if (Test-Path \"$dir\\`$PLUGINSDIR\\app-64.7z\") {",
                 "    Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
