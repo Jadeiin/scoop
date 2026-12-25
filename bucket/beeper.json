@@ -5,7 +5,7 @@
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://download.todesktop.com/2003241lzgn20jd/Beeper Setup 3.111.7 - Build 250819g4s11p2lb-x64.exe#/dl.7z",
+            "url": "https://download.todesktop.com/2003241lzgn20jd/Beeper%20Setup%203.111.7%20-%20Build%20250819g4s11p2lb-x64.exe#/dl.7z",
             "hash": "sha512:6a3591d373a62ed8392016043eef47046e9b1c64663ad8970b6d6d4379e9912dd9678f199f6449eca92e0afa34ebd328aea5f26156b04b344292663ad425d0bc",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
